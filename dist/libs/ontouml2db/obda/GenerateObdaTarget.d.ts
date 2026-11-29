@@ -1,6 +1,6 @@
-import { Node } from '../../ontouml2db/graph/Node';
-import { NodeProperty } from '../../ontouml2db/graph/NodeProperty';
-import { GraphAssociation } from '../../ontouml2db/graph/GraphAssociation';
+import { Node } from '@libs/ontouml2db/graph/Node';
+import { NodeProperty } from '@libs/ontouml2db/graph/NodeProperty';
+import { GraphAssociation } from '@libs/ontouml2db/graph/GraphAssociation';
 import { TracedNode } from '../tracker/TracedNode';
 export declare class GenerateObdaTarget {
     static generate(sourceNode: Node, project: string, tracedNode: TracedNode): string;

@@ -1,6 +1,6 @@
-import { Graph } from '../../ontouml2db/graph/Graph';
-import { Node } from '../../ontouml2db/graph/Node';
-import { Tracker } from '../../ontouml2db/tracker/Tracker';
+import { Graph } from '@libs/ontouml2db/graph/Graph';
+import { Node } from '@libs/ontouml2db/graph/Node';
+import { Tracker } from '@libs/ontouml2db/tracker/Tracker';
 import { GraphAssociation } from '../graph/GraphAssociation';
 import { GraphRelation } from '../graph/GraphRelation';
 export declare class SolvesCardinalityNtoN {

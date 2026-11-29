@@ -1,4 +1,4 @@
-import { GraphAssociation } from '../../ontouml2db/graph/GraphAssociation';
+import { GraphAssociation } from '@libs/ontouml2db/graph/GraphAssociation';
 export declare class NodeProperty {
     private id;
     private name;

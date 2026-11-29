@@ -1,5 +1,5 @@
-import { ModelElement, Project } from '../ontouml';
-import { VerificationIssue } from '../verification';
+import { ModelElement, Project } from '@libs/ontouml';
+import { VerificationIssue } from '@libs/verification';
 import { Service, ServiceOptions } from './..';
 export interface VerificationOptions extends ServiceOptions {
 }

@@ -1,4 +1,4 @@
-import { Class } from '../ontouml';
+import { Class } from '@libs/ontouml';
 import { VerificationIssue } from './';
 export declare class ClassVerification {
     static verifyClass(_class: Class): VerificationIssue[];

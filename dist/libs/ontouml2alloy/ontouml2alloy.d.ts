@@ -1,4 +1,4 @@
-import { OntoumlElement, Project, Package } from '../ontouml';
+import { OntoumlElement, Project, Package } from '@libs/ontouml';
 import { Service, ServiceIssue } from '..';
 export declare class Ontouml2Alloy implements Service {
     model: Package;

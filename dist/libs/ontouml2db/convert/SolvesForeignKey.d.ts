@@ -1,8 +1,8 @@
-import { Cardinality } from '../../ontouml2db/constants/enumerations';
-import { Graph } from '../../ontouml2db/graph/Graph';
-import { GraphRelation } from '../../ontouml2db/graph/GraphRelation';
-import { Node } from '../../ontouml2db/graph/Node';
-import { NodeProperty } from '../../ontouml2db/graph/NodeProperty';
+import { Cardinality } from '@libs/ontouml2db/constants/enumerations';
+import { Graph } from '@libs/ontouml2db/graph/Graph';
+import { GraphRelation } from '@libs/ontouml2db/graph/GraphRelation';
+import { Node } from '@libs/ontouml2db/graph/Node';
+import { NodeProperty } from '@libs/ontouml2db/graph/NodeProperty';
 export declare class SolvesForeignKey {
     static solves(graph: Graph): void;
     static removePKFromTargetNode1To1(graph: Graph): void;

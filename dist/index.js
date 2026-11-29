@@ -126679,6 +126679,22 @@ function transformCharacterizationConstraint(transformer) {
   }
 }
 
+// src/libs/ontouml2alloy/world_functions.ts
+var EXISTS_FIELD = "exists";
+function transformDistinctBranchingWorlds(transformer) {
+  const fields = [EXISTS_FIELD, ...transformer.worldFieldDeclarations.map(fieldNameOf)].filter((name) => name.length > 0);
+  if (!fields.length) {
+    return;
+  }
+  const differsIn = fields.map((field) => "w1." + field + " != w2." + field).join(" or ");
+  transformer.addFact(
+    "fact distinctBranchingWorlds {\n        all w: World | all disj w1, w2: w.next |\n                " + differsIn + "\n}"
+  );
+}
+function fieldNameOf(declaration) {
+  return declaration.split(":")[0].trim();
+}
+
 // src/libs/ontouml2alloy/ontouml2alloy.ts
 var Ontouml2Alloy = class {
   // [element, alias]
@@ -126732,6 +126748,7 @@ var Ontouml2Alloy = class {
     this.transformGeneralizationSets();
     this.transformProperties();
     this.transformRelations();
+    transformDistinctBranchingWorlds(this);
     this.worldFieldFacts = [...new Set(this.worldFieldFacts)];
     this.facts = [...new Set(this.facts)];
     this.relationPropertiesFacts = [...new Set(this.relationPropertiesFacts)];

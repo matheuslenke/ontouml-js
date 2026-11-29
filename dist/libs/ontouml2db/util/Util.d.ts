@@ -1,5 +1,5 @@
-import { Node } from '../../ontouml2db/graph/Node';
-import { ClassStereotype } from '../../ontouml';
+import { Node } from '@libs/ontouml2db/graph/Node';
+import { ClassStereotype } from '@libs/ontouml';
 import { Graph } from '../graph/Graph';
 export declare class Util {
     static findNodeById(id: string, nodes: Node[]): Node;

@@ -1,6 +1,6 @@
-import { GraphAssociation } from '../../ontouml2db/graph/GraphAssociation';
-import { Node } from '../../ontouml2db/graph/Node';
-import { GraphGeneralizationSet } from '../../ontouml2db/graph/GraphGeneralizationSet';
+import { GraphAssociation } from '@libs/ontouml2db/graph/GraphAssociation';
+import { Node } from '@libs/ontouml2db/graph/Node';
+import { GraphGeneralizationSet } from '@libs/ontouml2db/graph/GraphGeneralizationSet';
 export declare class GraphGeneralization extends GraphAssociation {
     private generalizationNode;
     private specializationNode;

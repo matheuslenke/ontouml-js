@@ -1,8 +1,8 @@
-import { Node } from '../../../ontouml2db/graph/Node';
-import { Graph } from '../../../ontouml2db/graph/Graph';
-import { GraphGeneralizationSet } from '../../../ontouml2db/graph/GraphGeneralizationSet';
-import { Cardinality } from '../../../ontouml2db/constants/enumerations';
-import { Tracker } from '../../../ontouml2db/tracker/Tracker';
+import { Node } from '@libs/ontouml2db/graph/Node';
+import { Graph } from '@libs/ontouml2db/graph/Graph';
+import { GraphGeneralizationSet } from '@libs/ontouml2db/graph/GraphGeneralizationSet';
+import { Cardinality } from '@libs/ontouml2db/constants/enumerations';
+import { Tracker } from '@libs/ontouml2db/tracker/Tracker';
 export declare class Lifting {
     static doLifting(graph: Graph, tracker: Tracker): void;
     static liftNode(node: Node, graph: Graph, tracker: Tracker): void;

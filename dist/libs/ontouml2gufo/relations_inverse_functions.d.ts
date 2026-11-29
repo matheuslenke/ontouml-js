@@ -1,4 +1,4 @@
-import { Relation } from '../ontouml';
+import { Relation } from '@libs/ontouml';
 import { Ontouml2Gufo } from './';
 export declare function getPartWholeSuperPropertyInverse(relation: Relation): string;
 export declare function getSuperPropertyFromStereotypeInverse(relation: Relation): string;

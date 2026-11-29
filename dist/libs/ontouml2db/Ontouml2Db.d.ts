@@ -1,7 +1,7 @@
-import { Graph } from '../ontouml2db/graph/Graph';
-import { Ontouml2DbOptions } from '../ontouml2db/Ontouml2DbOptions';
-import { Tracker } from '../ontouml2db/tracker/Tracker';
-import { Project } from '../ontouml';
+import { Graph } from '@libs/ontouml2db/graph/Graph';
+import { Ontouml2DbOptions } from '@libs/ontouml2db/Ontouml2DbOptions';
+import { Tracker } from '@libs/ontouml2db/tracker/Tracker';
+import { Project } from '@libs/ontouml';
 import { Service, ServiceIssue } from '..';
 export declare class Ontouml2Db implements Service {
     private graph;

@@ -1,6 +1,6 @@
-import { Class, GeneralizationSet, Generalization, Diagram, Project } from '../ontouml';
-import { Service } from '../service';
-import { ServiceIssue } from '../service_issue';
+import { Class, GeneralizationSet, Generalization, Diagram, Project } from '@libs/ontouml';
+import { Service } from '@libs/service';
+import { ServiceIssue } from '@libs/service_issue';
 import { Module } from './module';
 export declare class Modularizer implements Service {
     project: Project;

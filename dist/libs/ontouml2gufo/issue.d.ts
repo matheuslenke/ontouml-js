@@ -1,6 +1,6 @@
-import { ModelElement, Relation, Class, Property } from '../ontouml';
-import { ServiceIssue } from '../service_issue';
-import { ServiceIssueSeverity } from '../service_issue_severity';
+import { ModelElement, Relation, Class, Property } from '@libs/ontouml';
+import { ServiceIssue } from '@libs/service_issue';
+import { ServiceIssueSeverity } from '@libs/service_issue_severity';
 export declare const IssueType: {
     INVALID_BASE_IRI: {
         code: string;

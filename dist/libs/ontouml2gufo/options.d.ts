@@ -1,5 +1,5 @@
-import { ModelElement, Package } from '../ontouml';
-import { ServiceOptions } from '../service_options';
+import { ModelElement, Package } from '@libs/ontouml';
+import { ServiceOptions } from '@libs/service_options';
 export declare class Ontouml2GufoOptions implements ServiceOptions {
     format: string;
     baseIri: string;
