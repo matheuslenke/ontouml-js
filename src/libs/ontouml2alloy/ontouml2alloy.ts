@@ -3,6 +3,7 @@ import {
   transformProperty,
   transformClass,
   transformAdditionalClassConstraints,
+  transformKindDisjointness,
   transformAdditionalDatatypeConstraints,
   transformCharacterizationConstraint,
   transformGeneralization,
@@ -281,6 +282,7 @@ export class Ontouml2Alloy implements Service {
     }
 
     transformAdditionalClassConstraints(this);
+    transformKindDisjointness(this);
     transformAdditionalDatatypeConstraints(this);
 
     return true;
