@@ -126361,6 +126361,13 @@ function transformDisjointNaturesConstraint(transformer, _class) {
     }
   }
 }
+function transformKindDisjointness(transformer) {
+  const kinds = transformer.model.getAllClasses().filter((_class) => _class.hasUltimateSortalStereotype()).map((_class) => getNameNoSpaces(_class));
+  if (kinds.length < 2) {
+    return;
+  }
+  transformer.addWorldFieldFact("disj[" + kinds.join(",") + "]");
+}
 function transformAdditionalClassConstraints(transformer) {
   let objectClasses = [];
   let aspectClasses = [];
@@ -126802,6 +126809,7 @@ var Ontouml2Alloy = class {
       transformClass(this, _class);
     }
     transformAdditionalClassConstraints(this);
+    transformKindDisjointness(this);
     transformAdditionalDatatypeConstraints(this);
     return true;
   }
