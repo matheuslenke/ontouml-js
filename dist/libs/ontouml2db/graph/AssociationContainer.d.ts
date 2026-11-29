@@ -1,9 +1,9 @@
-import { GraphRelation } from '@libs/ontouml2db/graph/GraphRelation';
-import { GraphGeneralization } from '@libs/ontouml2db/graph/GraphGeneralization';
-import { Node } from '@libs/ontouml2db/graph/Node';
-import { GraphGeneralizationSet } from '@libs/ontouml2db/graph/GraphGeneralizationSet';
-import { AssociationContainerInterface } from '@libs/ontouml2db/graph/AssociationContainerInterface';
-import { GraphAssociation } from '@libs/ontouml2db/graph/GraphAssociation';
+import { GraphRelation } from '../../ontouml2db/graph/GraphRelation';
+import { GraphGeneralization } from '../../ontouml2db/graph/GraphGeneralization';
+import { Node } from '../../ontouml2db/graph/Node';
+import { GraphGeneralizationSet } from '../../ontouml2db/graph/GraphGeneralizationSet';
+import { AssociationContainerInterface } from '../../ontouml2db/graph/AssociationContainerInterface';
+import { GraphAssociation } from '../../ontouml2db/graph/GraphAssociation';
 export declare class AssociationContainer implements AssociationContainerInterface {
     private parentNode;
     private relations;

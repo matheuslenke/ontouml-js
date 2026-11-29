@@ -1,6 +1,6 @@
-import { Graph } from '@libs/ontouml2db/graph/Graph';
-import { Cardinality } from '@libs/ontouml2db/constants/enumerations';
-import { Project, ClassStereotype, Class } from '@libs/ontouml';
+import { Graph } from '../../ontouml2db/graph/Graph';
+import { Cardinality } from '../../ontouml2db/constants/enumerations';
+import { Project, ClassStereotype, Class } from '../../ontouml';
 export declare class Factory {
     graph: Graph;
     project: Project;

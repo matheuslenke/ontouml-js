@@ -1,4 +1,4 @@
-import { OntoumlElement, Class, Generalization, Relation } from '@libs/ontouml';
+import { OntoumlElement, Class, Generalization, Relation } from '../ontouml';
 import { VerificationIssueCode } from './';
 import { ServiceIssueSeverity, ServiceIssue } from './../';
 export declare class VerificationIssue implements ServiceIssue {

@@ -1,4 +1,4 @@
-import { Class } from '@libs/ontouml';
+import { Class } from '../ontouml';
 import { Ontouml2Gufo } from './';
 export declare function transformClass(transformer: Ontouml2Gufo, _class: Class): boolean;
 export declare function transformClassAsIndividual(transformer: Ontouml2Gufo, _class: Class): boolean;

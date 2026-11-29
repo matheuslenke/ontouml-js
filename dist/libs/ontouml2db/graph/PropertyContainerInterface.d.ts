@@ -1,4 +1,4 @@
-import { NodeProperty } from '@libs/ontouml2db/graph/NodeProperty';
+import { NodeProperty } from '../../ontouml2db/graph/NodeProperty';
 export interface PropertyContainerInterface {
     addProperty(property: NodeProperty): void;
     addProperties(properties: NodeProperty[]): void;

@@ -1,4 +1,4 @@
-import { Relation } from '@libs/ontouml';
+import { Relation } from '../ontouml';
 import { Ontouml2Gufo } from './';
 export declare function transformRelation(transformer: Ontouml2Gufo, relation: Relation): void;
 export declare function getPartWholeSuperProperty(relation: Relation): string;

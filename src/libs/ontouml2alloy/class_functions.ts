@@ -177,14 +177,46 @@ function transformDisjointNaturesConstraint(transformer: Ontouml2Alloy, _class: 
     const className = getNameNoSpaces(_class);
     if (differentNaturedClasses.length == 1) {
       transformer.addWorldFieldFact(
-        'disjoint[' + className + ',' + differentNaturedClasses[0] + ']'
+        'disj[' + className + ',' + differentNaturedClasses[0] + ']'
       );
     } else {
       transformer.addWorldFieldFact(
-        'disjoint[' + className + ',(' + differentNaturedClasses.join('+') + ')]'
+        'disj[' + className + ',(' + differentNaturedClasses.join('+') + ')]'
       );
     }
   }
+}
+
+/**
+ * States that no endurant instantiates two kinds.
+ *
+ * UFO allows an endurant at most one kind — the axiom a22 of Guizzardi et al., *UFO: Unified
+ * Foundational Ontology* (Applied Ontology, 2021), and its theorem t10 that kinds are
+ * necessarily disjoint. Without this a generated instance can show one object that is both a
+ * Person and an Organization, which no OntoUML model admits.
+ *
+ * Selection is by stereotype rather than by position in the hierarchy. A kind is normally at
+ * the top of one, but it may specialise a category — `kind Person` under
+ * `category PhysicalObject` — and is then not top level, so a structural test would silently
+ * leave it out. The ultimate sortals are exactly the six kinds: kind, collective, quantity,
+ * relator, mode and quality.
+ *
+ * Alloy's `disj` is variadic and means pairwise disjoint, so the whole axiom is one statement
+ * however many kinds the model declares. It is emitted as a fact of World because a class
+ * holds the endurants that instantiate it *in that world*.
+ */
+export function transformKindDisjointness(transformer: Ontouml2Alloy) {
+  const kinds = transformer.model
+    .getAllClasses()
+    .filter(_class => _class.hasUltimateSortalStereotype())
+    .map(_class => getNameNoSpaces(_class));
+
+  // One kind has nothing to be disjoint from, and `disj` needs at least two arguments.
+  if (kinds.length < 2) {
+    return;
+  }
+
+  transformer.addWorldFieldFact('disj[' + kinds.join(',') + ']');
 }
 
 export function transformAdditionalClassConstraints(transformer: Ontouml2Alloy) {
@@ -238,7 +270,7 @@ export function transformAdditionalDatatypeConstraints(transformer: Ontouml2Allo
       transformer.addFact(
         'fact additionalDatatypeFacts {\n' +
         '        Datatype = ' + datatypesNames.join('+') + '\n' +
-        '        disjoint[' + topLevelDatatypesNames.join(',') + ']\n' +
+        '        disj[' + topLevelDatatypesNames.join(',') + ']\n' +
         '}'
       );
     } else {

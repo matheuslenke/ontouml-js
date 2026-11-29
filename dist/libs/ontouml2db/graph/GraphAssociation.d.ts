@@ -1,5 +1,5 @@
-import { AssociationType } from '@libs/ontouml2db/constants/enumerations';
-import { Node } from '@libs/ontouml2db/graph/Node';
+import { AssociationType } from '../../ontouml2db/constants/enumerations';
+import { Node } from '../../ontouml2db/graph/Node';
 export declare class GraphAssociation {
     private id;
     private name;

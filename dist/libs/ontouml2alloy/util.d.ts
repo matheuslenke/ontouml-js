@@ -1,4 +1,4 @@
-import { OntoumlElement, Class, Relation, Generalization, Cardinality } from '@libs/ontouml';
+import { OntoumlElement, Class, Relation, Generalization, Cardinality } from '../ontouml';
 export declare function getNameNoSpaces(element: OntoumlElement): any;
 export declare function isTopLevel(_class: Class, generalizations: Generalization[]): boolean;
 export declare function getCardinalityKeyword(cardinality: Cardinality): "one" | "" | "lone" | "set" | "some";

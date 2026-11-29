@@ -1,4 +1,4 @@
-import { Package, Class, GeneralizationSet, Generalization, Relation, ModelElement, Diagram } from '@libs/ontouml';
+import { Package, Class, GeneralizationSet, Generalization, Relation, ModelElement, Diagram } from '../ontouml';
 export declare class Module {
     name: string;
     classes: Class[];

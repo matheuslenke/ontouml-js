@@ -1,4 +1,4 @@
-import { Relation, ModelElement } from '@libs/ontouml';
+import { Relation, ModelElement } from '../ontouml';
 import { Ontouml2Gufo } from './';
 export declare class UriManager {
     transformer: Ontouml2Gufo;

@@ -1,5 +1,5 @@
-import { Node } from '@libs/ontouml2db/graph/Node';
-import { NodeProperty } from '@libs/ontouml2db/graph/NodeProperty';
+import { Node } from '../../ontouml2db/graph/Node';
+import { NodeProperty } from '../../ontouml2db/graph/NodeProperty';
 export declare class Filter {
     private id;
     private sourceNode;

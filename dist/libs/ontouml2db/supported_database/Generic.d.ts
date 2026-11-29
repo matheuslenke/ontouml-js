@@ -1,8 +1,8 @@
 import { DbmsInterface } from './DbmsInterface';
-import { Graph } from '@libs/ontouml2db/graph/Graph';
-import { Node } from '@libs/ontouml2db/graph/Node';
-import { NodeProperty } from '@libs/ontouml2db/graph/NodeProperty';
-import { Ontouml2DbOptions } from '@libs/ontouml2db/Ontouml2DbOptions';
+import { Graph } from '../../ontouml2db/graph/Graph';
+import { Node } from '../../ontouml2db/graph/Node';
+import { NodeProperty } from '../../ontouml2db/graph/NodeProperty';
+import { Ontouml2DbOptions } from '../../ontouml2db/Ontouml2DbOptions';
 export declare class Generic implements DbmsInterface {
     types: Map<string, string>;
     constructor();

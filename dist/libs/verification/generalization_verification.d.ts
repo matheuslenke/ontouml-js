@@ -1,4 +1,4 @@
-import { Generalization } from '@libs/ontouml';
+import { Generalization } from '../ontouml';
 import { VerificationIssue } from './';
 export declare class GeneralizationVerification {
     static verifyGeneralization(generalization: Generalization): VerificationIssue[];

@@ -1,5 +1,5 @@
-import { PropertyContainerInterface } from '@libs/ontouml2db/graph/PropertyContainerInterface';
-import { NodeProperty } from '@libs/ontouml2db/graph/NodeProperty';
+import { PropertyContainerInterface } from '../../ontouml2db/graph/PropertyContainerInterface';
+import { NodeProperty } from '../../ontouml2db/graph/NodeProperty';
 export declare class PropertyContainer implements PropertyContainerInterface {
     private properties;
     constructor();

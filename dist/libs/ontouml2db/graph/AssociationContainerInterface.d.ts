@@ -1,7 +1,7 @@
-import { GraphRelation } from '@libs/ontouml2db/graph/GraphRelation';
-import { GraphGeneralization } from '@libs/ontouml2db/graph/GraphGeneralization';
-import { GraphAssociation } from '@libs/ontouml2db/graph/GraphAssociation';
-import { GraphGeneralizationSet } from '@libs/ontouml2db/graph/GraphGeneralizationSet';
+import { GraphRelation } from '../../ontouml2db/graph/GraphRelation';
+import { GraphGeneralization } from '../../ontouml2db/graph/GraphGeneralization';
+import { GraphAssociation } from '../../ontouml2db/graph/GraphAssociation';
+import { GraphGeneralizationSet } from '../../ontouml2db/graph/GraphGeneralizationSet';
 export interface AssociationContainerInterface {
     addRelation(relation: GraphRelation): void;
     getRelations(): GraphRelation[];

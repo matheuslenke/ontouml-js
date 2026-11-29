@@ -1,11 +1,11 @@
-import { PropertyContainerInterface } from '@libs/ontouml2db/graph/PropertyContainerInterface';
-import { AssociationContainerInterface } from '@libs/ontouml2db/graph/AssociationContainerInterface';
-import { NodeProperty } from '@libs/ontouml2db/graph/NodeProperty';
-import { GraphGeneralization } from '@libs/ontouml2db/graph/GraphGeneralization';
-import { GraphGeneralizationSet } from '@libs/ontouml2db/graph/GraphGeneralizationSet';
-import { GraphRelation } from '@libs/ontouml2db/graph/GraphRelation';
-import { GraphAssociation } from '@libs/ontouml2db/graph/GraphAssociation';
-import { ClassStereotype } from '@libs/ontouml';
+import { PropertyContainerInterface } from '../../ontouml2db/graph/PropertyContainerInterface';
+import { AssociationContainerInterface } from '../../ontouml2db/graph/AssociationContainerInterface';
+import { NodeProperty } from '../../ontouml2db/graph/NodeProperty';
+import { GraphGeneralization } from '../../ontouml2db/graph/GraphGeneralization';
+import { GraphGeneralizationSet } from '../../ontouml2db/graph/GraphGeneralizationSet';
+import { GraphRelation } from '../../ontouml2db/graph/GraphRelation';
+import { GraphAssociation } from '../../ontouml2db/graph/GraphAssociation';
+import { ClassStereotype } from '../../ontouml';
 export declare class Node implements PropertyContainerInterface, AssociationContainerInterface {
     private id;
     private name;

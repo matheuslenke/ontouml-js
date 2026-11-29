@@ -1,4 +1,4 @@
-import { Project, Package, Relation } from '@libs/ontouml';
+import { Project, Package, Relation } from '../ontouml';
 import { Issue, Ontouml2GufoOptions, Inspector, UriManager } from './';
 import { Quad, Writer } from 'n3';
 import { Service, ServiceIssue } from './..';

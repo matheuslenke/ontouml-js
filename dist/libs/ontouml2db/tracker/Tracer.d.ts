@@ -1,6 +1,6 @@
-import { Node } from '@libs/ontouml2db/graph/Node';
-import { NodeProperty } from '@libs/ontouml2db/graph/NodeProperty';
-import { Filter } from '@libs/ontouml2db/tracker/Filter';
+import { Node } from '../../ontouml2db/graph/Node';
+import { NodeProperty } from '../../ontouml2db/graph/NodeProperty';
+import { Filter } from '../../ontouml2db/tracker/Filter';
 import { TracedNode } from './TracedNode';
 export declare class Tracer {
     private sourceNode;

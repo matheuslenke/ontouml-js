@@ -126352,14 +126352,21 @@ function transformDisjointNaturesConstraint(transformer, _class) {
     const className = getNameNoSpaces(_class);
     if (differentNaturedClasses.length == 1) {
       transformer.addWorldFieldFact(
-        "disjoint[" + className + "," + differentNaturedClasses[0] + "]"
+        "disj[" + className + "," + differentNaturedClasses[0] + "]"
       );
     } else {
       transformer.addWorldFieldFact(
-        "disjoint[" + className + ",(" + differentNaturedClasses.join("+") + ")]"
+        "disj[" + className + ",(" + differentNaturedClasses.join("+") + ")]"
       );
     }
   }
+}
+function transformKindDisjointness(transformer) {
+  const kinds = transformer.model.getAllClasses().filter((_class) => _class.hasUltimateSortalStereotype()).map((_class) => getNameNoSpaces(_class));
+  if (kinds.length < 2) {
+    return;
+  }
+  transformer.addWorldFieldFact("disj[" + kinds.join(",") + "]");
 }
 function transformAdditionalClassConstraints(transformer) {
   let objectClasses = [];
@@ -126401,7 +126408,7 @@ function transformAdditionalDatatypeConstraints(transformer) {
     if (topLevelDatatypes.length >= 2) {
       const topLevelDatatypesNames = topLevelDatatypes.map((datatype) => getNameNoSpaces(datatype));
       transformer.addFact(
-        "fact additionalDatatypeFacts {\n        Datatype = " + datatypesNames.join("+") + "\n        disjoint[" + topLevelDatatypesNames.join(",") + "]\n}"
+        "fact additionalDatatypeFacts {\n        Datatype = " + datatypesNames.join("+") + "\n        disj[" + topLevelDatatypesNames.join(",") + "]\n}"
       );
     } else {
       transformer.addFact(
@@ -126440,7 +126447,7 @@ function transformGeneralizationSet(transformer, genSet) {
   const children = genSet.generalizations.map((gen) => getNameNoSpaces(gen.specific));
   let fact = "fact generalizationSet {\n";
   if (genSet.isDisjoint)
-    fact += "        disjoint[" + children.join(",") + "]\n";
+    fact += "        disj[" + children.join(",") + "]\n";
   if (genSet.isComplete)
     fact += "        " + getNameNoSpaces(parent) + " = " + children.join("+") + "\n";
   fact += "}";
@@ -126819,6 +126826,7 @@ var Ontouml2Alloy = class {
       transformClass(this, _class);
     }
     transformAdditionalClassConstraints(this);
+    transformKindDisjointness(this);
     transformAdditionalDatatypeConstraints(this);
     return true;
   }

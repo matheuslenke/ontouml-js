@@ -1,8 +1,8 @@
-import { GraphRelation } from '@libs/ontouml2db/graph/GraphRelation';
-import { GraphGeneralization } from '@libs/ontouml2db/graph/GraphGeneralization';
-import { GraphAssociation } from '@libs/ontouml2db/graph/GraphAssociation';
-import { GraphGeneralizationSet } from '@libs/ontouml2db/graph/GraphGeneralizationSet';
-import { Node } from '@libs/ontouml2db/graph/Node';
+import { GraphRelation } from '../../ontouml2db/graph/GraphRelation';
+import { GraphGeneralization } from '../../ontouml2db/graph/GraphGeneralization';
+import { GraphAssociation } from '../../ontouml2db/graph/GraphAssociation';
+import { GraphGeneralizationSet } from '../../ontouml2db/graph/GraphGeneralizationSet';
+import { Node } from '../../ontouml2db/graph/Node';
 export declare class Graph {
     private nodes;
     private sourceNodes;

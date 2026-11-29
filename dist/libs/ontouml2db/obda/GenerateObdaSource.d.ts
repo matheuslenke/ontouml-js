@@ -1,6 +1,6 @@
-import { Node } from '@libs/ontouml2db/graph/Node';
-import { Tracer } from '@libs/ontouml2db/tracker/Tracer';
-import { TracedNode } from '@libs/ontouml2db/tracker/TracedNode';
+import { Node } from '../../ontouml2db/graph/Node';
+import { Tracer } from '../../ontouml2db/tracker/Tracer';
+import { TracedNode } from '../../ontouml2db/tracker/TracedNode';
 export declare class GenerateObdaSource {
     static generate(tracer: Tracer, tracedNode: TracedNode): string;
     static getSelect(sourceNode: Node, tracedNode: TracedNode): string;

@@ -1,7 +1,7 @@
-import { Node } from '@libs/ontouml2db/graph/Node';
-import { Tracer } from '@libs/ontouml2db/tracker/Tracer';
-import { Graph } from '@libs/ontouml2db/graph/Graph';
-import { NodeProperty } from '@libs/ontouml2db/graph/NodeProperty';
+import { Node } from '../../ontouml2db/graph/Node';
+import { Tracer } from '../../ontouml2db/tracker/Tracer';
+import { Graph } from '../../ontouml2db/graph/Graph';
+import { NodeProperty } from '../../ontouml2db/graph/NodeProperty';
 export declare class Tracker {
     private traceMap;
     constructor(graph: Graph);
