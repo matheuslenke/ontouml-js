@@ -177,11 +177,11 @@ function transformDisjointNaturesConstraint(transformer: Ontouml2Alloy, _class: 
     const className = getNameNoSpaces(_class);
     if (differentNaturedClasses.length == 1) {
       transformer.addWorldFieldFact(
-        'disjoint[' + className + ',' + differentNaturedClasses[0] + ']'
+        'disj[' + className + ',' + differentNaturedClasses[0] + ']'
       );
     } else {
       transformer.addWorldFieldFact(
-        'disjoint[' + className + ',(' + differentNaturedClasses.join('+') + ')]'
+        'disj[' + className + ',(' + differentNaturedClasses.join('+') + ')]'
       );
     }
   }
@@ -270,7 +270,7 @@ export function transformAdditionalDatatypeConstraints(transformer: Ontouml2Allo
       transformer.addFact(
         'fact additionalDatatypeFacts {\n' +
         '        Datatype = ' + datatypesNames.join('+') + '\n' +
-        '        disjoint[' + topLevelDatatypesNames.join(',') + ']\n' +
+        '        disj[' + topLevelDatatypesNames.join(',') + ']\n' +
         '}'
       );
     } else {

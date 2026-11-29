@@ -29,7 +29,7 @@ export function transformGeneralizationSet(transformer: Ontouml2Alloy, genSet: G
     .map(gen => getNameNoSpaces(gen.specific));
 
   let fact = 'fact generalizationSet {\n';
-  if (genSet.isDisjoint) fact += '        disjoint[' + children.join(',') + ']\n';
+  if (genSet.isDisjoint) fact += '        disj[' + children.join(',') + ']\n';
   if (genSet.isComplete) fact += '        ' + getNameNoSpaces(parent) + ' = ' + children.join('+') + '\n';
   fact += '}';
 
