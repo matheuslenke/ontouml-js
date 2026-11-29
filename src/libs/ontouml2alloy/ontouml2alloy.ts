@@ -3,6 +3,7 @@ import {
   transformProperty,
   transformClass,
   transformAdditionalClassConstraints,
+  transformDistinctBranchingWorlds,
   transformAdditionalDatatypeConstraints,
   transformCharacterizationConstraint,
   transformGeneralization,
@@ -84,6 +85,10 @@ export class Ontouml2Alloy implements Service {
     this.transformGeneralizationSets();
     this.transformProperties();
     this.transformRelations();
+
+    // Last, because it compares every field of World, and the relation pass is what declares
+    // the last of them.
+    transformDistinctBranchingWorlds(this);
 
     // removes possible duplicate facts and funs
     this.worldFieldFacts = [...new Set(this.worldFieldFacts)];
